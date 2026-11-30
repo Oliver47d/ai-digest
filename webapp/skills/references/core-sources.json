@@ -1,0 +1,1099 @@
+{
+  "schema_version": "daily-source-tasks-1",
+  "config_version": "public-source-tasks-v1",
+  "timezone": "Asia/Shanghai",
+  "budget": {
+    "max_sources": 94,
+    "max_candidates": 300,
+    "max_deep_reads": 80,
+    "max_minutes": 45,
+    "reserve_deep_reads_per_slice": 5,
+    "max_retry_rounds": 2
+  },
+  "sources": [
+    {
+      "source_id": "source_bea4293d5edd",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "slices": [
+        "model",
+        "agent",
+        "opinion"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_f771d4f56ad4",
+      "name": "Anthropic Research",
+      "url": "https://www.anthropic.com/research",
+      "slices": [
+        "model",
+        "agent",
+        "paper",
+        "benchmark"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_f6aa679babd7",
+      "name": "Anthropic News",
+      "url": "https://www.anthropic.com/news",
+      "slices": [
+        "model",
+        "agent",
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_9c92f29eb293",
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "slices": [
+        "model",
+        "paper",
+        "benchmark"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_4e5aee58ba57",
+      "name": "Google Research",
+      "url": "https://research.google/blog/rss/",
+      "slices": [
+        "model",
+        "paper",
+        "benchmark"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_141dd720a5f1",
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "slices": [
+        "model",
+        "agent"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_61d3148bc057",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "slices": [
+        "model",
+        "agent",
+        "paper",
+        "benchmark"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_475f0516d380",
+      "name": "MiniMax Research",
+      "url": "https://www.minimax.cn/blog",
+      "slices": [
+        "model",
+        "agent",
+        "paper"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_12f8d6ea049b",
+      "name": "Zhipu Research",
+      "url": "https://www.zhipuai.cn/zh/research",
+      "slices": [
+        "model",
+        "agent",
+        "paper"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_e547d0d8cbe3",
+      "name": "DeepSeek Change Log",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "slices": [
+        "model",
+        "agent"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_c6b8a33e7fa1",
+      "name": "Cohere Blog",
+      "url": "https://cohere.com/blog",
+      "slices": [
+        "model",
+        "agent"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_101d8ce4b445",
+      "name": "xAI News",
+      "url": "https://x.ai/news",
+      "slices": [
+        "model",
+        "agent"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_689dc3f1b092",
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/feed/",
+      "slices": [
+        "model",
+        "paper",
+        "agent",
+        "media"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_d2ca103c6ca9",
+      "name": "Microsoft AI News",
+      "url": "https://news.microsoft.com/source/topics/ai/",
+      "slices": [
+        "model",
+        "hardware",
+        "agent"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_be916dd0ebce",
+      "name": "Seed",
+      "url": "https://seed.bytedance.com/zh/",
+      "slices": [
+        "model",
+        "paper"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_6aeb88a47c92",
+      "name": "Cursor Blog",
+      "url": "https://cursor.com/cn/blog",
+      "slices": [
+        "agent",
+        "opinion"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_5a7556eb675c",
+      "name": "Cursor Changelog",
+      "url": "https://cursor.com/cn/changelog",
+      "slices": [
+        "agent"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_0ba9c25b45ce",
+      "name": "Perplexity Blog",
+      "url": "https://www.perplexity.ai/hub/blog",
+      "slices": [
+        "agent",
+        "model"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_fd36049347d4",
+      "name": "LangChain Blog",
+      "url": "https://www.langchain.com/blog",
+      "slices": [
+        "agent",
+        "opinion"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_3ccc18a956ca",
+      "name": "LlamaIndex Blog",
+      "url": "https://www.llamaindex.ai/blog",
+      "slices": [
+        "agent",
+        "benchmark"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_5f519fa31dd1",
+      "name": "Pinecone Blog",
+      "url": "https://www.pinecone.io/blog/",
+      "slices": [
+        "agent"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_985e561bc559",
+      "name": "Together Blog",
+      "url": "https://www.together.ai/blog",
+      "slices": [
+        "agent",
+        "hardware"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_4f6ef809674e",
+      "name": "vLLM Blog",
+      "url": "https://vllm.ai/blog",
+      "slices": [
+        "agent",
+        "hardware"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_ed1a47282cf4",
+      "name": "Cloudflare AI",
+      "url": "https://blog.cloudflare.com/tag/ai/rss/",
+      "slices": [
+        "agent",
+        "model"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_dbdbb37cd61b",
+      "name": "Databricks Blog",
+      "url": "https://www.databricks.com/blog",
+      "slices": [
+        "agent",
+        "hardware"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_e60f411a5811",
+      "name": "NVIDIA Technical Blog",
+      "url": "https://developer.nvidia.com/blog/feed/",
+      "slices": [
+        "hardware",
+        "agent",
+        "benchmark"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_219951b2c406",
+      "name": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/feed/",
+      "slices": [
+        "hardware",
+        "vc"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_3a70ef018ef1",
+      "name": "AMD Newsroom",
+      "url": "https://newsroom.amd.com/",
+      "slices": [
+        "hardware"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_eba2c2270e8b",
+      "name": "Cerebras Blog",
+      "url": "https://www.cerebras.ai/blog",
+      "slices": [
+        "hardware"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_5be2bf41e557",
+      "name": "Apple ML Research",
+      "url": "https://machinelearning.apple.com/",
+      "slices": [
+        "hardware",
+        "paper"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_badb73b5e13f",
+      "name": "Google Cloud Compute",
+      "url": "https://cloud.google.com/blog/products/compute",
+      "slices": [
+        "hardware"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_50914fe5c60c",
+      "name": "AWS Machine Learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "slices": [
+        "hardware",
+        "agent"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_a6905861f36a",
+      "name": "Intel Newsroom",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/home.html",
+      "slices": [
+        "hardware"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_5227abe14b68",
+      "name": "Arm Newsroom",
+      "url": "https://newsroom.arm.com/",
+      "slices": [
+        "hardware"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_7451b4c03c14",
+      "name": "Crunchbase News",
+      "url": "https://news.crunchbase.com/feed/",
+      "slices": [
+        "vc"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_2b7e99c5db34",
+      "name": "Bessemer Atlas",
+      "url": "https://www.bvp.com/atlas",
+      "slices": [
+        "vc",
+        "opinion"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_2312482d14fc",
+      "name": "Greylock Greymatter",
+      "url": "https://greylock.com/blog/greymatter/",
+      "slices": [
+        "vc",
+        "opinion"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_20966c851db7",
+      "name": "36Kr",
+      "url": "https://36kr.com/",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_16818cbb13f1",
+      "name": "PEdaily",
+      "url": "https://www.pedaily.cn/",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_bac787cbb973",
+      "name": "CAC",
+      "url": "https://www.cac.gov.cn/",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_a181291a3c04",
+      "name": "启明创投中文新闻室",
+      "url": "https://www.qimingvc.com/cn/newsroom",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_74d93f50c117",
+      "name": "a16z Investment News",
+      "url": "https://a16z.com/category/general/investment-news/",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_ae66e495c252",
+      "name": "Accel Official News",
+      "url": "https://www.accel.com/news",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_9b743696bf72",
+      "name": "HongShan 发展动态",
+      "url": "https://www.hongshan.com/newsroom/",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_d671326cc154",
+      "name": "真格基金官方动态",
+      "url": "https://www.zhenfund.com/zh/story",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_48fd01e4efda",
+      "name": "国家数据局意见征求",
+      "url": "https://www.nda.gov.cn/sjj/hdjl/yjzq/list/index_pc_1.html",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_69730d44ad95",
+      "name": "工信部科技司文件发布",
+      "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_b2fb15e24444",
+      "name": "国家发改委政策通知",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_f274ef8a8eab",
+      "name": "国家发改委规范性文件",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/ghxwj/",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_eba9152e8270",
+      "name": "网信办数据治理政策法规",
+      "url": "https://www.cac.gov.cn/wxzw/sjzl/zcfg/A09370805index_1.htm",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_e2925aef5829",
+      "name": "EU Digital Strategy News",
+      "url": "https://digital-strategy.ec.europa.eu/en/news",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_b35840b6db40",
+      "name": "BIS News and Updates",
+      "url": "https://www.bis.gov/news-updates",
+      "slices": [
+        "vc"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_91a73416bff5",
+      "name": "Federal Register AI Documents RSS",
+      "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bsearch_type_id%5D=3&conditions%5Bterm%5D=artificial+intelligence",
+      "slices": [
+        "vc"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_724d0ef1a167",
+      "name": "NIST AI Standards News",
+      "url": "https://www.nist.gov/news-events/news-updates/tag/2810121",
+      "slices": [
+        "vc",
+        "benchmark"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_85e376e7f687",
+      "name": "Sebastian Raschka",
+      "url": "https://sebastianraschka.com/blog/",
+      "slices": [
+        "opinion",
+        "paper"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_c242ffb14b50",
+      "name": "Eugene Yan",
+      "url": "https://eugeneyan.com/",
+      "slices": [
+        "opinion",
+        "agent"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_a4df7cd9a9c0",
+      "name": "Latent Space",
+      "url": "https://latent.space/",
+      "slices": [
+        "opinion",
+        "media"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_3b6105cfa73f",
+      "name": "IEEE Spectrum AI",
+      "url": "https://spectrum.ieee.org/topic/artificial-intelligence/",
+      "slices": [
+        "opinion",
+        "hardware"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_8df3614a9972",
+      "name": "METR Updates",
+      "url": "https://metr.org/blog/",
+      "slices": [
+        "benchmark",
+        "opinion"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_e3caaea65cc5",
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/",
+      "slices": [
+        "benchmark"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_ad5732584a03",
+      "name": "Hugging Face Daily Papers",
+      "url": "https://huggingface.co/papers",
+      "slices": [
+        "paper"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_7e5f019e8e57",
+      "name": "arXiv cs.CL",
+      "url": "https://arxiv.org/rss/cs.CL",
+      "slices": [
+        "paper"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_1f5fc9ea3df2",
+      "name": "arXiv cs.AI",
+      "url": "https://arxiv.org/rss/cs.AI",
+      "slices": [
+        "paper"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_05b71ae729b2",
+      "name": "arXiv cs.LG",
+      "url": "https://arxiv.org/rss/cs.LG",
+      "slices": [
+        "paper"
+      ],
+      "method": "rss",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_06c94f036e3c",
+      "name": "arXiv cs.CV",
+      "url": "https://arxiv.org/list/cs.CV/recent",
+      "slices": [
+        "paper"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_57a6a98fbc7b",
+      "name": "arXiv cs.RO",
+      "url": "https://arxiv.org/list/cs.RO/recent",
+      "slices": [
+        "paper"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_d71cf90bb1c2",
+      "name": "arXiv cs.SD",
+      "url": "https://arxiv.org/list/cs.SD/recent",
+      "slices": [
+        "paper"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_a4698c01a08a",
+      "name": "TWIML Episodes",
+      "url": "https://twimlai.com/podcast/twimlai",
+      "slices": [
+        "media",
+        "opinion"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_d5428d030dff",
+      "name": "IBM Technology",
+      "url": "https://www.youtube.com/@IBMTechnology/videos",
+      "slices": [
+        "media"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_e1bb7eb20524",
+      "name": "Two Minute Papers",
+      "url": "https://www.youtube.com/@TwoMinutePapers/videos",
+      "slices": [
+        "media"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_c3988cb63037",
+      "name": "AI Explained",
+      "url": "https://www.youtube.com/@aiexplained-official/videos",
+      "slices": [
+        "media"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_9d4875557473",
+      "name": "bycloud",
+      "url": "https://www.youtube.com/@bycloudAI/videos",
+      "slices": [
+        "media"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_af384aff7a25",
+      "name": "Google DeepMind Video",
+      "url": "https://www.youtube.com/@GoogleDeepMind/videos",
+      "slices": [
+        "media"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_69e8dd7c0c2d",
+      "name": "OpenAI Video",
+      "url": "https://www.youtube.com/@OpenAI/videos",
+      "slices": [
+        "media"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_e085860dace8",
+      "name": "GitHub Trending",
+      "url": "https://github.com/trending?since=daily",
+      "slices": [
+        "discovery"
+      ],
+      "method": "browser",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_cb40d756bb21",
+      "name": "Product Hunt Official MCP",
+      "url": "https://mcp.producthunt.com/mcp",
+      "slices": [
+        "discovery"
+      ],
+      "method": "mcp",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_e4c8bca8d6b3",
+      "name": "LangGraph Releases",
+      "url": "https://github.com/langchain-ai/langgraph/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_0934362bf309",
+      "name": "Browser Use Releases",
+      "url": "https://github.com/browser-use/browser-use/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_e4d1a553c06a",
+      "name": "CrewAI Releases",
+      "url": "https://github.com/crewAIInc/crewAI/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_9a6de9ee6035",
+      "name": "Agno Releases",
+      "url": "https://github.com/agno-agi/agno/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_705d18fb3c9f",
+      "name": "Claude Code Releases",
+      "url": "https://github.com/anthropics/claude-code/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_6b522d124dcf",
+      "name": "Codex Releases",
+      "url": "https://github.com/openai/codex/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_febd9d799462",
+      "name": "OpenCode Releases",
+      "url": "https://github.com/anomalyco/opencode/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_16798fa4b223",
+      "name": "OpenHands Releases",
+      "url": "https://github.com/OpenHands/OpenHands/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_e4daece1eb3d",
+      "name": "Gemini CLI Releases",
+      "url": "https://github.com/google-gemini/gemini-cli/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_0e86e174265a",
+      "name": "Cline Releases",
+      "url": "https://github.com/cline/cline/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_b7aae8f6c011",
+      "name": "Ollama Releases",
+      "url": "https://github.com/ollama/ollama/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_48997f89982b",
+      "name": "llama.cpp Releases",
+      "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_1b6aa6b25c79",
+      "name": "vLLM Releases",
+      "url": "https://github.com/vllm-project/vllm/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_94b482af1af4",
+      "name": "SGLang Releases",
+      "url": "https://github.com/sgl-project/sglang/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_9dc8974c9654",
+      "name": "Dify Releases",
+      "url": "https://github.com/langgenius/dify/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_04a18ececccc",
+      "name": "RAGFlow Releases",
+      "url": "https://github.com/infiniflow/ragflow/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_a75afe56da65",
+      "name": "Context7 Releases",
+      "url": "https://github.com/upstash/context7/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    },
+    {
+      "source_id": "source_960175583b06",
+      "name": "GitHub MCP Releases",
+      "url": "https://github.com/github/github-mcp-server/releases.atom",
+      "slices": [
+        "agent"
+      ],
+      "method": "atom",
+      "enabled": true,
+      "core_daily": true
+    }
+  ]
+}
